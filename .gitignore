@@ -129,3 +129,5 @@ dmypy.json
 lightning_logs/
 checkpoints/local/
 hdf5_data/
+*.db
+*.db-journal
